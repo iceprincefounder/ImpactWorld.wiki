@@ -1,6 +1,6 @@
 ![ImpactWorldLogo](https://user-images.githubusercontent.com/16664056/150739065-bd23c05c-965d-4457-8635-9c7e7e13842c.png)
 
-## Welcome to the ImpactWorld wiki!
+Welcome to the ImpactWorld wiki!
 
 There is an extremely easy-to-use character plugin for Unreal Engine.
 
